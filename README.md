@@ -16,7 +16,7 @@ claude plugin install etlgen@fibtec-etlgen
 .claude-plugin/marketplace.json     the marketplace: one entry, source ./plugin
 plugin/                             THE PLUGIN: only this folder is installed or submitted to the directory
   .claude-plugin/plugin.json          its manifest (the version is set here, and only here)
-  .claude-plugin/icon.png             its listing icon (square PNG, 512 to 2048 px)
+  .claude-plugin/icon.png             its listing icon (square PNG, 512 to 2048 px), named by `icon` in the manifest
   skills/generate/SKILL.md            the skill
   README.md, LICENSE
 tests/  scripts/  .github/           development only: not installed, not part of the plugin

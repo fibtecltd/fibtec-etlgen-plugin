@@ -394,6 +394,17 @@ def test_the_icon_is_a_square_png_the_directory_accepts():
     assert len(data) < 2 * 1024 * 1024, "the directory takes under 2 MB"
 
 
+def test_the_manifest_names_the_icon_by_a_path_inside_the_plugin(plugin):
+    # The directory reads `icon` from plugin.json when a version is submitted, so the listing icon does not rest on a
+    # copy captured once. A relative path to a committed file is the stable form: an external or temporary URL is
+    # what can lapse. `claude plugin validate` checks none of this (a missing file and an external URL both pass).
+    icon = plugin["icon"]
+
+    assert icon.startswith("./") and "://" not in icon and ".." not in icon.split("/")
+    assert (PLUGIN_DIR / icon).is_file()
+    assert (PLUGIN_DIR / icon).resolve() == ICON_PATH.resolve()
+
+
 def test_the_plugin_readme_is_long_enough_and_says_what_the_plugin_runs_and_sends():
     readme = README_PATH.read_text(encoding="utf-8")
     prose = re.sub(r"```.*?```", "", readme, flags=re.S)
