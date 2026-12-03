@@ -1,8 +1,10 @@
 # ETL Integrator for Claude Code
 
-**Status: alpha (0.1.x).** A [Claude Code](https://claude.com/claude-code) plugin for [Fibtec's ETL Integrator](https://etlgen.fibtec.co.uk):
+**Status: beta (0.1.x).** A [Claude Code](https://claude.com/claude-code) plugin for [Fibtec's ETL Integrator](https://etlgen.fibtec.co.uk):
 describe a source and a destination (an XSD, a JSON Schema, a CSV sample, SQL DDL and others) and get back the
 Python that connects them, or a REST or GraphQL connector, or a webhook handler.
+
+The plugin is [listed in the Claude directory](https://claude.ai/customize/plugins/id/7a1a728b-3fc2-40ae-a69b-8a6bc6281045%40anthropic-plugin-directory?via=directory); you can also install it from this repository, below.
 
 It adds one skill, `generate` (invoked as `/etlgen:generate`, or simply by asking Claude to generate an ETL
 script). The skill drives the `etlgen` command-line client, so your schemas are read from disk and the results
