@@ -47,7 +47,7 @@ the commands Claude runs, so the key has to be in your own environment:
 
 ```bash
 export ETLGEN_API_KEY=...       # read it from your password manager or secret store; never commit it
-export ETLGEN_BASE_URL=https://<key-api-id>.execute-api.<region>.amazonaws.com   # copy it from the API keys page
+export ETLGEN_BASE_URL=https://api.etlgen.fibtec.co.uk   # the key API; the API keys page shows it too
 ```
 
 `ETLGEN_BASE_URL` is the **key API's** address, not the portal's. The portal shows it on the **API keys**

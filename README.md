@@ -52,7 +52,7 @@ python scripts/plugin_live_tests.py --stand-in
 
 # your own Read key against the real key API (exported in this shell, never on a command line)
 read -rsp 'Read key: ' ETLGEN_API_KEY; echo; export ETLGEN_API_KEY
-export ETLGEN_BASE_URL=https://<key-api-id>.execute-api.<region>.amazonaws.com
+export ETLGEN_BASE_URL=https://api.etlgen.fibtec.co.uk
 python scripts/plugin_live_tests.py
 ```
 

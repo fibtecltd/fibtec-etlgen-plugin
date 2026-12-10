@@ -15,7 +15,7 @@ and the result is a Markdown report to read or paste back.
 
     # your own Read key, against the real key API (export both in this shell first)
     read -rsp 'Read key: ' ETLGEN_API_KEY; echo; export ETLGEN_API_KEY
-    export ETLGEN_BASE_URL=<the KeyApiUrl>
+    export ETLGEN_BASE_URL=<the key API's address, https://api.etlgen.fibtec.co.uk>
     python scripts/plugin_live_tests.py
 
 What it will not do: take a key as an argument (the environment only); print or save the key (everything
