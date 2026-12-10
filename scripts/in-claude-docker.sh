@@ -21,7 +21,7 @@
 #
 #   # your Read key, against the real key API
 #   read -rsp 'Read key: ' ETLGEN_API_KEY; echo; export ETLGEN_API_KEY
-#   export ETLGEN_BASE_URL=<the KeyApiUrl>
+#   export ETLGEN_BASE_URL=<the key API's address, https://api.etlgen.fibtec.co.uk>
 #   docker compose run --rm -T -e ETLGEN_API_KEY -e ETLGEN_BASE_URL \
 #     -v ~/projects/fibtec-etlgen-plugin:/workspace/fibtec-etlgen-plugin \
 #     -w /workspace/fibtec-etlgen-plugin --entrypoint bash claude scripts/in-claude-docker.sh
